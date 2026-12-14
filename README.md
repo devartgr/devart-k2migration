@@ -9,8 +9,8 @@ entirely from the web interface.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.0.0-orange)
-![License](https://img.shields.io/badge/License-GPLv3-red)
+![Release](https://img.shields.io/badge/Version-1.0.1-orange)
+![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 > ## ⚠️ Warning: read before you run
 >
@@ -80,14 +80,49 @@ on demand.
 There is no compatibility layer for Joomla 3, 4, 5 or PHP below 8.3 on the
 destination.
 
+## Version 1.0.1
+
+DevArt K2 Migration **1.0.1** moves to GPL-3.0-or-later, points update metadata
+at the renamed GitHub repo `devartgr/devart-k2migration`, and adds Dashboard
+GitHub / JED / Demo hubs.
+
+### Highlights
+
+- SPDX `GPL-3.0-or-later` on manifests and first-party code
+- Full GNU GPL v3 text as `LICENSE.txt` in the repository and installable package
+- Update server / changelog / info URLs use
+  `https://github.com/devartgr/devart-k2migration`
+- Administrator Dashboard: GitHub, JED, and Demo hubs plus a project support note
+- Safe update from 1.0.0
+
+See [CHANGELOG.md](CHANGELOG.md) for the full public changelog.
+
 ## Installation
 
-1. Download `pkg_devartk2migration_vX.Y.Z.zip` from the
-   [Releases](../../releases) page.
+1. Download `pkg_devartk2migration_v1.0.1.zip` from
+   [GitHub Releases](https://github.com/devartgr/devart-k2migration/releases).
 2. In the Joomla 6 administrator go to **System → Install → Extensions** and
    upload the ZIP, or run
    `php cli/joomla.php extension:install --path=/path/to/package.zip`.
 3. Open **Components → DevArt K2 Migration**.
+
+## Download
+
+Latest release:
+
+`pkg_devartk2migration_v1.0.1.zip`
+
+GitHub releases:
+
+https://github.com/devartgr/devart-k2migration/releases
+
+Direct download:
+
+https://github.com/devartgr/devart-k2migration/releases/download/v1.0.1/pkg_devartk2migration_v1.0.1.zip
+
+SHA-256:
+
+`b584a458c0647f1d70f5cad5013bee5eb53bad1301e603753151529a08f5afcf`
 
 ## How it works
 
@@ -147,7 +182,8 @@ GNU General Public License version 3 or later.
 
 Copyright (C) 2026 [Kostas Stathopoulos - DevArt](https://devart.gr)
 
-*Joomla! is a registered trademark of Open Source Matters, Inc. This project is
-independent and is not affiliated with Joomla or the K2 project.*
+> DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+> Joomla! is a registered trademark of Open Source Matters, Inc.
+> This project is not affiliated with the K2 project.
 
 <!-- Keywords: K2 to Joomla 6 migration, migrate K2 to Joomla 4, 5, 6, Joomla 3 to Joomla 6, convert K2 items to Joomla articles, K2 migration tool -->
