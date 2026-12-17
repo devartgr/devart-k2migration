@@ -6,12 +6,12 @@
 		<element>pkg_devartk2migration</element>
 		<type>package</type>
 		<client>site</client>
-		<version>1.0.1</version>
+		<version>1.0.2</version>
 		<infourl title="DevArt K2 Migration">https://github.com/devartgr/devart-k2migration</infourl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://github.com/devartgr/devart-k2migration/releases/download/v1.0.1/pkg_devartk2migration_v1.0.1.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://github.com/devartgr/devart-k2migration/releases/download/v1.0.2/pkg_devartk2migration_v1.0.2.zip</downloadurl>
 		</downloads>
-		<sha256>b584a458c0647f1d70f5cad5013bee5eb53bad1301e603753151529a08f5afcf</sha256>
+		<sha256>1c02bbc750edccd2fc29d2a7a7625016f04e882c59179bc2b4cb6a6b8361da75</sha256>
 		<tags>
 			<tag>stable</tag>
 		</tags>
@@ -22,4 +22,3 @@
 		<maintainerurl>https://devart.gr</maintainerurl>
 	</update>
 </updates>
-

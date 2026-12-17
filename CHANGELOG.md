@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2 — 2026-12-17
+
+### Packaging
+
+- KM-01: package postflight enables the console plugin only on install /
+  discover_install — updates no longer re-enable a plugin an operator disabled
+
 ## 1.0.1 — 2026-12-13
 
 ### Product

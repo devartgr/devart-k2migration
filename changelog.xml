@@ -3,17 +3,14 @@
     <changelog>
         <element>pkg_devartk2migration</element>
         <type>package</type>
-        <version>1.0.1</version>
+        <version>1.0.2</version>
         <change>
-            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
-            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
-            <item>GitHub repository renamed to devartgr/devart-k2migration — update server, changelog, and info URLs updated</item>
-            <item>Administrator Dashboard: GitHub / JED / Demo hubs plus project support note (parity with DevArt Rating / Support)</item>
+            <item>KM-01: console plugin enabled only on install / discover_install — updates no longer re-enable a disabled plugin</item>
         </change>
         <note>
             <item>Requires Joomla 6.0+ and PHP 8.3+</item>
             <item>Install or update using the full pkg_devartk2migration package only</item>
-            <item>Safe update from 1.0.0</item>
+            <item>Safe update from 1.0.1</item>
         </note>
     </changelog>
 </changelogs>

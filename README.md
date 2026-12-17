@@ -9,7 +9,7 @@ entirely from the web interface.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.0.1-orange)
+![Release](https://img.shields.io/badge/Version-1.0.2-orange)
 ![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 > ## ⚠️ Warning: read before you run
@@ -80,6 +80,18 @@ on demand.
 There is no compatibility layer for Joomla 3, 4, 5 or PHP below 8.3 on the
 destination.
 
+## Version 1.0.2
+
+DevArt K2 Migration **1.0.2** fixes package postflight so updates no longer
+re-enable a console plugin an operator intentionally disabled (KM-01).
+
+### Highlights
+
+- KM-01: console plugin enabled only on install / discover_install
+- Safe update from 1.0.1
+
+See [CHANGELOG.md](CHANGELOG.md) for the full public changelog.
+
 ## Version 1.0.1
 
 DevArt K2 Migration **1.0.1** moves to GPL-3.0-or-later, points update metadata
@@ -95,11 +107,9 @@ GitHub / JED / Demo hubs.
 - Administrator Dashboard: GitHub, JED, and Demo hubs plus a project support note
 - Safe update from 1.0.0
 
-See [CHANGELOG.md](CHANGELOG.md) for the full public changelog.
-
 ## Installation
 
-1. Download `pkg_devartk2migration_v1.0.1.zip` from
+1. Download `pkg_devartk2migration_v1.0.2.zip` from
    [GitHub Releases](https://github.com/devartgr/devart-k2migration/releases).
 2. In the Joomla 6 administrator go to **System → Install → Extensions** and
    upload the ZIP, or run
@@ -110,7 +120,7 @@ See [CHANGELOG.md](CHANGELOG.md) for the full public changelog.
 
 Latest release:
 
-`pkg_devartk2migration_v1.0.1.zip`
+`pkg_devartk2migration_v1.0.2.zip`
 
 GitHub releases:
 
@@ -118,11 +128,11 @@ https://github.com/devartgr/devart-k2migration/releases
 
 Direct download:
 
-https://github.com/devartgr/devart-k2migration/releases/download/v1.0.1/pkg_devartk2migration_v1.0.1.zip
+https://github.com/devartgr/devart-k2migration/releases/download/v1.0.2/pkg_devartk2migration_v1.0.2.zip
 
 SHA-256:
 
-`b584a458c0647f1d70f5cad5013bee5eb53bad1301e603753151529a08f5afcf`
+`1c02bbc750edccd2fc29d2a7a7625016f04e882c59179bc2b4cb6a6b8361da75`
 
 ## How it works
 
